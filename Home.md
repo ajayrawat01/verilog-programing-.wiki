@@ -1,0 +1,2 @@
+Welcome to the Verilog-programing- wiki!
+hi, my name is Ajay I am an engineering graduate. currently doing training from maven silicon and searching for a job have to little bit more generous about your feature I don't know what will happen but one day it is going took be ok that I know because##  every day is not same until you don't make it different for make making it different you have to give your 100% whatever you want to do so be happy and be free
